@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LiveMotion local inputs and generated reports
+data/cache/
+outputs/
