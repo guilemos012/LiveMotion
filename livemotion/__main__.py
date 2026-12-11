@@ -39,6 +39,8 @@ def report(match_id):
     return {
         "match_id": match_id,
         "source": "StatsBomb Open Data",
+        "teams": [event["team"]["name"] for event in records
+                  if event["type"]["name"] == "Starting XI"],
         "revision": REVISION,
         "raw_events_sha256": hashes()[str(match_id)],
         "events_canonical_sha256": fingerprint(records),

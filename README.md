@@ -37,3 +37,14 @@ O diretor move um jogador por vez em 0,5, 1 ou 2 m. O defensor de linha mais pr�
 O Brier histórico foi 0,0690 no modelo contextual e 0,0651 no comparador geométrico. Valores menores indicam melhor desempenho nessa métrica. Os cenários expressam a resposta condicional do modelo. Um freeze frame registra apenas jogadores observados e não estabelece causalidade, trajetória ou tempo disponível para o movimento. Dados fornecidos por [StatsBomb Open Data](https://github.com/hudl/open-data).
 
 Para reproduzir o treino e a avaliação nos 64 jogos de 2018, execute `uv run --locked python -m livemotion.fit --out outputs/refit.json`. Compare o resultado com `models/contextual.json`.
+
+## Figuras para a apresentação
+
+```sh
+uv run --locked python -m livemotion
+uv run --locked python -m livemotion.figures
+```
+
+O renderizador lê `outputs/replays.json` e grava sete figuras em `outputs/figures`, cada uma em PNG (3840 × 2160) e SVG. O conjunto inclui o mapa da partida e dois painéis por lance prioritário, um de análise da finalização e um de comparação com a hipótese selecionada. Para outro relatório, use `--input caminho/replays.json --out caminho/figures`.
+
+Nas comparações, a contagem de defensores no corredor é discreta. Um deslocamento pequeno junto à borda pode mudar o total de zero para um e produzir um salto na estimativa de xG. O painel mostra a mudança de contagem junto ao delta, que é condicionado ao modelo e ao freeze frame.
