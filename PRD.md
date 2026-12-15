@@ -4,7 +4,7 @@
 
 Ajudar a equipe de transmissão a decidir o que vale mostrar depois de uma finalização. Para cada lance selecionado, gerar um card com a jogada observada, uma posição alternativa para um defensor ou para o goleiro e a variação estimada na qualidade da chance.
 
-A entrega para a LiveMode é um PDF de até 12 slides. O motor roda localmente em Python e gera imagens estáticas e dados auditáveis. Frontend, backend web, deploy, vídeo e reconstrução 3D ficam fora do escopo.
+O motor roda localmente em Python e gera imagens estáticas e dados auditáveis. Frontend, backend web, deploy, vídeo e reconstrução 3D ficam fora do escopo.
 
 ## Dados verificados
 
@@ -92,4 +92,4 @@ Parâmetros da sondagem, na ordem de atributos acima. A inferência aplica `sigm
 - A auditoria registra 27 chutes, rejeições, probabilidades finitas entre 0 e 1 e até dois cards de eventos distintos. Repetir o cenário observado reproduz o escore original.
 - O teste de Di María reproduz a tabela dentro de 0,01 pp. Verificar que remover desfecho, trajetória, desvio e xG oficial mantém as previsões.
 - Duas execuções geram o mesmo CSV, ranking e frases. O manifesto identifica revisão, hashes, modelo, parâmetros, origem e divisão dos dados de treino.
-- O PDF contém os gráficos gerados, explica valor editorial e limitações, credita StatsBomb e usa seu logo, com até 12 slides.
+- Os materiais da PoC incluem os gráficos gerados, explicam o valor editorial e as limitações e creditam StatsBomb com seu logo.
